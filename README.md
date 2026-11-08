@@ -36,6 +36,7 @@ My projects bring together rigorous physics, performant implementation, and prac
 | Project | Focus | Why it matters |
 | --- | --- | --- |
 | **[PyMieSim](https://github.com/MartinPdeS/PyMieSim)** | Lorenz–Mie scattering · Python/C++ | Models particle–illumination interactions and detector coupling for optical scattering problems. Published in *Optics Continuum*. |
+| **[MomentRT](https://github.com/MartinPdeS/MomentRT)** | Biomedical optics · Angular-moment transport | Models light transport in scattering media with diffusion and higher-order moment methods, including contact-sensor geometries. |
 | **[SuPyMode](https://github.com/MartinPdeS/SuPyMode)** | Fiber components · Eigenmode methods | Simulates mode evolution and coupling in tapered fiber systems with a workflow suited to design and optimization. |
 | **[FlowCyPy](https://github.com/MartinPdeS/FlowCyPy)** | Flow-cytometry digital twin | Links physical scattering, fluidics, detector electronics, noise, and measured signals in a single end-to-end modeling framework. |
 | **[LightWave2D](https://github.com/MartinPdeS/LightWave2D)** | 2D FDTD · Photonics | Covers propagation, scattering, diffraction, waveguides, gratings, resonators, and lenses in a flexible simulation environment. |
